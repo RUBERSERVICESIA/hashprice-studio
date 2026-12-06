@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-12-06T14:38:32.998Z",
+  "endpoints": 10,
+  "endpointsTotal": 10,
+  "market": {
+    "ok": true,
+    "items": 219,
+    "sources": [
+      {
+        "label": "Altair Tech (US)",
+        "count": 24,
+        "ok": true
+      },
+      {
+        "label": "MiningStore (US)",
+        "count": 25,
+        "ok": true
+      },
+      {
+        "label": "AsicMarketPlace",
+        "count": 152,
+        "ok": true
+      },
+      {
+        "label": "D-Central",
+        "count": 17,
+        "ok": true
+      },
+      {
+        "label": "Kaboomracks (OTC)",
+        "count": 10,
+        "ok": true
+      }
+    ]
+  },
+  "errors": []
+}

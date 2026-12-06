@@ -1,0 +1,13 @@
+{
+  "name": "hashprice-studio-ios",
+  "version": "1.7.0",
+  "private": true,
+  "description": "HashPrice Studio para iPhone: PWA + proxy de datos",
+  "main": "server.js",
+  "scripts": {
+    "sync": "node sync.js",
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": { "node": ">=18" }
+}
