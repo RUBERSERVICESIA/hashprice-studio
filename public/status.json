@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-08T03:41:49.631Z",
+  "generatedAt": "2026-12-08T15:01:10.851Z",
   "endpoints": 10,
   "endpointsTotal": 10,
   "market": {
     "ok": true,
-    "items": 219,
+    "items": 196,
     "sources": [
       {
         "label": "Altair Tech (US)",
-        "count": 24,
-        "ok": true
+        "count": 0,
+        "ok": false
       },
       {
         "label": "MiningStore (US)",
