@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T16:54:32.878Z",
+  "generatedAt": "2026-12-29T22:31:41.376Z",
   "endpoints": 10,
   "endpointsTotal": 10,
   "market": {
     "ok": true,
-    "items": 221,
+    "items": 220,
     "sources": [
       {
         "label": "Altair Tech (US)",
@@ -23,7 +23,7 @@
       },
       {
         "label": "D-Central",
-        "count": 17,
+        "count": 16,
         "ok": true
       },
       {
